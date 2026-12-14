@@ -35,9 +35,10 @@ nav .w{display:flex;align-items:center;gap:20px;height:64px}
 nav b{font:600 18px "Space Grotesk";margin-right:auto;white-space:nowrap;display:flex;align-items:center;gap:10px}
 nav b img{width:32px;height:32px;border-radius:50%;object-fit:cover}
 nav .scroll{display:flex;gap:2px}
-nav .scroll a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:6px;white-space:nowrap;color:var(--mute)}
+nav .scroll a{flex:none;text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:6px;white-space:nowrap;color:var(--mute)}
+nav .scroll{scrollbar-width:none}nav .scroll::-webkit-scrollbar{display:none}
 nav .scroll a:hover{color:var(--ink);background:var(--soft)}
-@media(max-width:720px){nav b span{display:none}}
+@media(max-width:720px){nav b span{display:none}nav b{margin-right:4px}nav .w{gap:8px}nav b img{flex:none}nav .scroll{flex:1}nav .scroll a{padding:10px 6px;font-size:13.5px}}@media(max-width:400px){nav b{display:none}}@media(max-width:375px){nav .scroll a{padding:10px 5px;font-size:13px}}
 </style>
 <nav><div class="w"><b><img src="img/photo-sq.jpg" alt=""><span>Hadi El Ayoubi</span></b><div class="scroll">
 <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
