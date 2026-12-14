@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hadi El Ayoubi — Portfolio</title>
+<meta name="claude:search" content="Engineering portfolio of a robotics, artificial intelligence and computer vision engineering student. Visitors browse research internships and engineering projects as cards, then open each one for the full case study with photos, videos, results and technologies. Clean professional look in white and charcoal with a single blue accent, like an online résumé.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0f14);--soft:light-dark(#f4f5f6,#121820);--ink:light-dark(#0b0f14,#e8ecf1);--mute:light-dark(#525b66,#9aa5b1);--line:light-dark(#e2e5e9,#232c37);--card:light-dark(#fff,#101620);--acc:light-dark(#1f5eff,#5b8cff);--dark:#0b0f14}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0}
+h2{font-size:clamp(32px,4.6vw,46px);letter-spacing:-.01em}
+a{color:inherit}img,video{display:block;max-width:100%}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(64px,9vw,112px) 0}
+.k{color:var(--acc);font-weight:600;font-size:15px;margin:0 0 12px}
+.lead{color:var(--mute);max-width:64ch;margin:16px 0 0;font-size:17px}
+.chip{display:inline-block;font-size:13px;padding:3px 10px;border-radius:6px;background:var(--soft);border:1px solid var(--line);margin:0 6px 6px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:8px;text-decoration:none;border:1px solid currentColor;cursor:pointer;background:none;font:600 15px Inter,sans-serif;color:inherit}
+.btn.f{background:var(--acc);color:#fff;border-color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:20px;height:64px}
+nav b{font:600 18px "Space Grotesk";margin-right:auto;white-space:nowrap;display:flex;align-items:center;gap:10px}
+nav b img{width:32px;height:32px;border-radius:50%;object-fit:cover}
+nav .scroll{display:flex;gap:2px}
+nav .scroll a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:6px;white-space:nowrap;color:var(--mute)}
+nav .scroll a:hover{color:var(--ink);background:var(--soft)}
+@media(max-width:720px){nav b span{display:none}}
+</style>
+<nav><div class="w"><b><img src="img/photo-sq.jpg" alt=""><span>Hadi El Ayoubi</span></b><div class="scroll">
+<a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--dark);color:#e8ecf1;position:relative;overflow:hidden;padding:clamp(56px,8vw,104px) 0}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent,#000 60%)}
+.hero .w{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(32px,6vw,80px);align-items:center}
+.hero .k{color:#7fa5ff}
+.hero h1{font-size:clamp(46px,7vw,84px);letter-spacing:-.025em}
+.hero .role{font:500 clamp(20px,2.4vw,26px)/1.3 "Space Grotesk";color:#c4cdd8;margin:18px 0 0}
+.hero p{max-width:56ch;color:#aab4c0;margin:20px 0 30px;font-size:17px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn:not(.f){border-color:#ffffff40}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:48px;background:#ffffff1f;border:1px solid #ffffff1f;border-radius:10px;overflow:hidden;max-width:620px}
+.facts div{background:var(--dark);padding:16px 18px;font-size:14px;color:#9aa5b1}
+.facts strong{display:block;font:600 28px "Space Grotesk";color:#fff}
+.port{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 80px #0008;border:1px solid #ffffff22}
+.port img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.port span{position:absolute;left:12px;bottom:12px;right:12px;background:#0b0f14d9;backdrop-filter:blur(6px);padding:10px 14px;border-radius:8px;font-size:14px;color:#c4cdd8}
+.port span b{color:#fff;display:block;font-weight:600}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}.port{max-width:340px;order:-1}}
+@media(max-width:420px){.facts strong{font-size:22px}.facts div{padding:12px}}
+</style>
+<header class="hero"><div class="w">
+<div>
+<div class="k">Engineering portfolio</div>
+<h1>Hadi El Ayoubi</h1>
+<div class="role">Engineering student in robotics, artificial intelligence and computer vision</div>
+<p>Final-year engineering student at Polytech Dijon (Robotics &amp; Instrumentation). I build systems that connect perception to action: learning a robot's posture from images, ROS 2 simulation, sensor integration and embedded software.</p>
+<div class="acts"><a class="btn f" href="#experience">View my experience</a><a class="btn" href="#projects">Projects</a></div>
+<div class="facts"><div><strong>2</strong>research internships</div><div><strong>8</strong>engineering projects</div><div><strong>6</strong>robots worked on</div></div>
+</div>
+<div class="port"><img src="img/photo.jpg" alt="Portrait of Hadi El Ayoubi"><span><b>Polytech Dijon · 5th year</b>Robotics &amp; Instrumentation</span></div>
+</div></header>
+
+<style>
+.about .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,80px);align-items:start}
+.about p{margin:0 0 16px;font-size:17px}
+.pill{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.pill div{border:1px solid var(--line);border-radius:10px;padding:16px}
+.pill b{display:block;font:600 17px "Space Grotesk";margin-bottom:4px}.pill span{color:var(--mute);font-size:14px}
+.langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+@media(max-width:860px){.about .w{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.pill{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about"><div class="w">
+<div><div class="k">Profile</div><h2>An engineer between perception and action</h2></div>
+<div>
+<p>After two years of preparatory classes in mechanical engineering at Saint-Joseph University of Beirut, I joined the Robotics &amp; Instrumentation engineering program at Polytech Dijon. My two internships at INSERM U1093 CAPS, the second one in collaboration with the ICB laboratory, took me into research robotics: humanoid and industrial robots, embedded sensors, vision models and simulation.</p>
+<p>How I work: validate each building block before adding complexity, measure everything, and drop an approach that does not work instead of holding on to it.</p>
+<div class="pill">
+<div><b>Perception &amp; AI</b><span>DINOv2, regression, stereo vision</span></div>
+<div><b>Robotics</b><span>ROS 2, MoveIt, Gazebo, Nav2</span></div>
+<div><b>Systems</b><span>Python, C++, Arduino, SQL</span></div>
+</div>
+<div class="langs"><span class="chip">Arabic · native</span><span class="chip">French · bilingual</span><span class="chip">English · fluent (TOEIC 845)</span></div>
+</div>
+</div></section>
+
+<style>
+#experience{background:var(--soft)}
+.xp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:44px}
+.xc{display:flex;flex-direction:column;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;padding:0;color:inherit;font:inherit;cursor:pointer;transition:transform .25s,box-shadow .25s,border-color .25s}
+.xc:hover{transform:translateY(-3px);box-shadow:0 18px 40px #0b0f1418;border-color:var(--acc)}
+.logos{display:flex;align-items:center;gap:14px;padding:18px 26px;border-bottom:1px solid var(--line);background:#fff;min-height:84px}
+.logos img{height:48px;width:auto;object-fit:contain}
+.logos i{width:1px;height:36px;background:#e2e5e9}
+.xc .b{padding:26px;display:flex;flex-direction:column;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--mute);font-size:14px;margin-bottom:12px}
+.meta b{color:var(--acc);font-weight:600}
+.xc h3{font-size:clamp(22px,2.6vw,28px);margin-bottom:12px}
+.xc p{margin:0 0 16px;color:var(--mute)}
+.xc .tg{margin-bottom:18px}
+.go{margin-top:auto;font-weight:600;color:var(--acc)}
+@media(max-width:860px){.xp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience"><div class="w">
+<div class="k">Experience</div>
+<h2>Research internships</h2>
+<p class="lead">Two internships at INSERM U1093 CAPS in Dijon. Open each one for the full case study, photos and results.</p>
+<div class="xp">
+<button class="xc" data-x="i26">
+<div class="logos"><img src="img/logo-inserm.png" alt="Inserm U1093"><i></i><img src="img/logo-icb.png" alt="ICB laboratory"></div>
+<div class="b">
+<div class="meta"><b>Apr – Aug 2026 · 4 months</b><span>INSERM U1093 CAPS × ICB, Dijon</span></div>
+<h3>Predicting a robot's posture from a single image</h3>
+<p>A complete learning pipeline that maps an image of the scene to the robot's arm joint angles, built on Pepper, then validated on a Franka FR3 robot, both real and simulated. Best direct model: 12.75 mm mean hand error.</p>
+<div class="tg"><span class="chip">DINOv2</span><span class="chip">scikit-learn</span><span class="chip">ROS 2</span><span class="chip">MoveIt</span><span class="chip">Gazebo</span></div>
+<span class="go">Read the full case study →</span>
+</div></button>
+<button class="xc" data-x="i25">
+<div class="logos"><img src="img/logo-inserm.png" alt="Inserm U1093"></div>
+<div class="b">
+<div class="meta"><b>May – Jun 2025 · 1 month</b><span>INSERM U1093 CAPS, Dijon</span></div>
+<h3>Pepper software and Nicla Sense ME sensors</h3>
+<p>Rewrote the Pepper robot's Python code into object-oriented modules, moved its data to a single SQL database, and built a real-time interface for two motion sensors used in neuroscience experiments.</p>
+<div class="tg"><span class="chip">Python</span><span class="chip">OOP</span><span class="chip">SQL</span><span class="chip">Arduino</span><span class="chip">GUI</span></div>
+<span class="go">Read more →</span>
+</div></button>
+</div>
+</div></section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 28px}
+.filters button{min-height:42px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--mute);font:500 15px Inter;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:22px}
+.pj{position:relative;display:block;aspect-ratio:4/3;border-radius:16px;overflow:hidden;padding:0;border:0;cursor:pointer;background:#0b0f14;text-align:start;color:#fff;font:inherit}
+.pj>img,.pj>svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pj:hover>img,.pj:hover>svg{transform:scale(1.05)}
+.pj[data-p=medibot]>img{object-position:12% 50%}
+.gal video{max-height:70vh}
+.pj::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,#0b0f14f0 100%)}
+.pj .b{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:22px}
+.pj small{display:block;color:#a9c1ff;font-weight:600;font-size:13px;margin-bottom:6px}
+.pj h3{font-size:22px}
+.pj .go{display:block;margin-top:10px;color:#dbe2ea;font-size:14px;opacity:.85}
+</style>
+<section id="projects"><div class="w">
+<div class="k">Projects</div>
+<h2>Engineering projects</h2>
+<p class="lead">From autonomous hospital robots and robust control to 3D vision and deep learning. Open a project to see its photos, videos and full details.</p>
+<div class="filters" id="filters"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+#skills{background:var(--dark);color:#e8ecf1}
+#skills .k{color:#7fa5ff}#skills .lead{color:#9aa5b1}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;margin-top:44px;background:#ffffff1a;border:1px solid #ffffff1a;border-radius:14px;overflow:hidden}
+.sk div{background:var(--dark);padding:24px}
+.sk h3{font-size:19px;margin-bottom:14px}
+.sk span{display:inline-block;margin:0 6px 8px 0;padding:4px 11px;border-radius:6px;background:#ffffff12;border:1px solid #ffffff14;font-size:14px;color:#d3dae2}
+</style>
+<section id="skills"><div class="w">
+<div class="k">Skills</div>
+<h2>Technical toolbox</h2>
+<p class="lead">Tools I have used in internships and projects, from sensors to models.</p>
+<div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+.tl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;margin-top:44px}
+.tl h3{font-size:21px;margin-bottom:20px}
+.it{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.it em{font-style:normal;color:var(--acc);font-weight:600;font-size:14px}
+.it b{display:block;font-weight:600}.it span{color:var(--mute);font-size:15px}
+.it .lg{display:block;width:max-content;max-width:100%;background:#fff;border-radius:6px;padding:6px 10px;margin-top:10px;border:1px solid var(--line)}
+.it .lg img{height:44px;width:auto}
+@media(max-width:800px){.tl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="education"><div class="w">
+<div class="k">Background</div>
+<h2>Education and certifications</h2>
+<div class="tl">
+<div><h3>Education</h3>
+<div class="it"><em>2024 – 2027</em><div><b>Engineering degree, Robotics &amp; Instrumentation</b><span>Polytech Dijon, Université Bourgogne Europe</span><div class="lg"><img src="img/logo-polytech.png" alt="Polytech Dijon"></div></div></div>
+<div class="it"><em>2022 – 2024</em><div><b>Preparatory classes in mechanical engineering</b><span>ESIB, Faculty of Engineering, Saint-Joseph University of Beirut (USJ), Lebanon</span><div class="lg"><img src="img/logo-usj.png" alt="USJ ESIB" style="height:64px"></div></div></div>
+</div>
+<div><h3>Certifications</h3>
+<div class="it"><em>2025</em><div><b>ROS 2 for Beginners (ROS Jazzy)</b><span>Udemy</span></div></div>
+<div class="it"><em>2025</em><div><b>TOEIC — 845 / 990</b><span>Professional English</span></div></div>
+<div class="it"><em>2022</em><div><b>DELF B2</b><span>French</span></div></div>
+<div class="it"><em>2021</em><div><b>Car maintenance</b><span>Safadi Foundation, program supported by the European Union</span></div></div>
+</div>
+</div>
+</div></section>
+
+<style>
+#contact{background:var(--soft);border-top:1px solid var(--line)}
+#contact .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.cl{display:grid;gap:10px}
+.cl a,.cl div{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:58px;padding:0 20px;border-radius:10px;background:var(--card);border:1px solid var(--line);text-decoration:none;font-weight:600;flex-wrap:wrap}
+.cl a:hover{border-color:var(--acc)}.cl small{font-weight:400;color:var(--mute);font-size:15px}
+footer{padding:24px 0;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+@media(max-width:800px){#contact .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact"><div class="w">
+<div><div class="k">Contact</div><h2>Let's talk</h2><p class="lead">For a technical discussion, a collaboration or a question about my work, feel free to reach out.</p></div>
+<div class="cl">
+<a href="mailto:ayoubihadi36@gmail.com">Email <small>ayoubihadi36@gmail.com</small></a>
+<div>Phone <small>+33 6 03 05 85 26</small></div>
+<a href="https://www.linkedin.com/in/hadi-el-ayoubi-485ab0332/">LinkedIn <small>hadi-el-ayoubi ↗</small></a>
+<a href="https://github.com/Ayoubihadi">GitHub <small>Ayoubihadi ↗</small></a>
+<div>Location <small>Le Creusot · Dijon, France</small></div>
+</div>
+</div></section>
+<footer><div class="w">© 2026 Hadi El Ayoubi</div></footer>
+
+<style>
+dialog{border:0;padding:0;border-radius:16px;max-width:min(1040px,95vw);width:100%;max-height:94vh;background:var(--card);color:var(--ink);box-shadow:0 30px 80px #0007}
+dialog::backdrop{background:#0b0f14cc}
+body:has(dialog[open]){overflow:hidden}
+.mh{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 24px;background:var(--card);border-bottom:1px solid var(--line);z-index:3}
+.mh h3{font-size:20px}
+.x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--soft);color:var(--ink);font-size:22px;cursor:pointer;flex:none}
+.mb{padding:clamp(18px,3vw,32px)}
+.mb>p.in{font-size:17px;margin:0 0 8px}
+.mb .meta{margin-bottom:16px}
+.dl{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin-bottom:20px;width:max-content;max-width:100%}
+.dl img{height:40px;width:auto}
+.sec{margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
+.sec h4{font-size:20px;margin:0 0 6px}
+.sec>p.s{color:var(--mute);margin:0 0 18px}
+.sec ul{padding-left:20px;margin:0}.sec li{margin:6px 0}
+.pipe{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pipe span{border:1px solid var(--line);background:var(--soft);padding:10px 14px;border-radius:8px;font-weight:500;font-size:15px}
+.pipe span.a{background:var(--acc);border-color:var(--acc);color:#fff}
+.pipe i{font-style:normal;color:var(--mute)}
+.ph{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ph div{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.ph small{color:var(--acc);font-weight:600;font-size:13px}
+.ph b{font:600 16px/1.25 "Space Grotesk"}
+.ph span{color:var(--mute);font-size:14px;flex:1}
+.ph strong{font:600 22px "Space Grotesk";margin-top:8px}
+.ph em{font-style:normal;font-size:13px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.bar{display:grid;grid-template-columns:9em minmax(0,1fr) 5.2em;gap:12px;align-items:center;margin:10px 0;font-size:14px}
+.bar i{height:24px;background:var(--soft);border-radius:4px;overflow:hidden}.bar i b{display:block;height:100%;background:color-mix(in srgb,var(--mute) 55%,transparent)}
+.bar.a i b{background:var(--acc)}
+.bar span:last-child{font-weight:600;text-align:end;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.kp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.kp div{border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14px;color:var(--mute)}
+.kp strong{display:block;font:600 26px "Space Grotesk";color:var(--ink)}
+.kp div:first-child strong{color:var(--acc)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}
+.gal figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.gal figure>button{display:block;width:100%;padding:0;border:0;background:#fff;cursor:zoom-in}
+.gal img,.gal video,.gal svg{width:100%;aspect-ratio:16/10;object-fit:contain;background:#0b0f14;display:block}
+.gal figure.w2{grid-column:1/-1}.gal figure.w2 img,.gal figure.w2 video{aspect-ratio:16/8}
+.gal img.wh{background:#fff}
+.gal figcaption{padding:10px 14px;font-size:14px;color:var(--mute)}
+.les{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.les div{padding:16px;border-radius:12px;background:var(--soft)}
+.les b{display:block;font:600 16px "Space Grotesk";margin-bottom:6px}
+.les span{font-size:15px;color:var(--mute)}
+.cols{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th,.tbl td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+.tbl th{color:var(--mute);font-weight:500}
+#lb img{width:100%;max-height:84vh;object-fit:contain;background:#fff}
+@media(max-width:900px){.ph{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.two,.les,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.ph{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:6.5em minmax(0,1fr) 4.6em}}
+</style>
+<dialog id="dlg"><div class="mh"><h3 id="dt"></h3><button class="x" data-close aria-label="Close">×</button></div><div class="mb" id="db"></div></dialog>
+<dialog id="lb"><div class="mh"><h3 id="lt" style="font-size:17px"></h3><button class="x" data-close aria-label="Close">×</button></div><img id="li" alt=""></dialog>
+
+<template id="i26">
+<div class="dl"><img src="img/logo-inserm.png" alt="Inserm U1093"><img src="img/logo-icb.png" alt="ICB"></div>
+<div class="meta"><b>Apr – Aug 2026 · 4 months</b><span>INSERM U1093 CAPS × ICB laboratory, Dijon</span></div>
+<p class="in">To grasp an object, a robot usually calibrates its camera, reconstructs the object's 3D position and solves inverse kinematics. On Pepper, whose cameras sit in a moving head, that chain is fragile. I studied an alternative: <b>learning the mapping from image to joint angles directly</b>, a kind of inverse kinematics learned from data, and validated it in three successive setups.</p>
+<div style="margin-top:14px"><span class="chip">Python</span><span class="chip">DINOv2</span><span class="chip">scikit-learn</span><span class="chip">ROS 2 Humble</span><span class="chip">MoveIt</span><span class="chip">Gazebo</span><span class="chip">Pepper</span><span class="chip">Franka FR3</span></div>
+
+<div class="sec"><h4>Method</h4><p class="s">A pre-trained vision model turns each image into a 384-dimensional vector, then a regression model predicts the joint configuration.</p>
+<div class="pipe"><span>RGB image</span><i>→</i><span class="a">DINOv2</span><i>→</i><span>384-D latent vector</span><i>→</i><span class="a">Regression model</span><i>→</i><span>Joint angles</span></div></div>
+
+<div class="sec"><h4>Four-stage approach</h4><p class="s">Start from a simple, controlled problem, validate each block, then grow the size and richness of the data.</p><div class="ph" id="phases"></div></div>
+
+<div class="sec"><h4>The neural network halves the hand error</h4><p class="s">Franka FR3 simulation, 1000 images, leave-one-out evaluation. Mean end-effector error computed by forward kinematics.</p>
+<div class="two"><div><div id="bars"></div><p class="note">A geometric strategy, colour segmentation followed by inverse kinematics, reaches 0.89 mm. It serves as a reference but relies on explicit object detection, not on direct learning.</p></div>
+<div class="kp"><div><strong>12.75 mm</strong>mean spatial error of the MLP</div><div><strong>85.5 %</strong>of predictions within 2 cm</div><div><strong>R² 0.991</strong>on joint angles</div><div><strong>−50.6 %</strong>error compared with Ridge</div></div></div></div>
+
+<div class="sec"><h4>Pepper results</h4><p class="s">A cleaner acquisition protocol on the real robot, then a spatial evaluation in Gazebo.</p>
+<table class="tbl"><thead><tr><th>Setup</th><th>Best model</th><th>Result</th></tr></thead><tbody>
+<tr><td>First dataset (17 images)</td><td>Nearest neighbour</td><td>0.090 rad</td></tr>
+<tr><td>Clean dataset (76 images)</td><td>KNN-2</td><td>0.0373 rad</td></tr>
+<tr><td>Clean dataset, segmented</td><td>KNN-2</td><td>0.0649 rad</td></tr>
+<tr><td>Spatial error in Gazebo</td><td>Hybrid cosine N = 2</td><td>15.99 mm</td></tr>
+</tbody></table></div>
+
+<div class="sec"><h4>Photos and analysis</h4><p class="s">Setup, robots and the figures used to analyse the models.</p>
+<div class="gal">
+<figure><button data-lb="img/pepper-setup.jpg" data-t="Pepper facing the experiment table"><img src="img/pepper-setup.jpg" alt="Pepper facing the table"></button><figcaption>Pepper facing the workspace</figcaption></figure>
+<figure><button data-lb="img/objet.jpg" data-t="3D-printed grasping target"><img src="img/objet.jpg" alt="Grasping target"></button><figcaption>3D-printed grasping target</figcaption></figure>
+<figure><button data-lb="img/setup-propre.jpg" data-t="New acquisition setup"><img src="img/setup-propre.jpg" alt="New acquisition setup"></button><figcaption>Controlled acquisition setup</figcaption></figure>
+<figure><button data-lb="img/franka-sim.jpg" data-t="Franka FR3 in Gazebo"><img src="img/franka-sim.jpg" alt="Franka FR3 in Gazebo"></button><figcaption>Franka FR3 in Gazebo, ROS 2</figcaption></figure>
+<figure class="w2"><button data-lb="img/attention.jpg" data-t="DINOv2 attention map"><img class="wh" src="img/attention.jpg" alt="DINOv2 attention map"></button><figcaption>DINOv2 attention: the model uses the object but also the surrounding scene</figcaption></figure>
+<figure><button data-lb="img/hybrid-n2.jpg" data-t="Predicted vs real posture in Gazebo"><img class="wh" src="img/hybrid-n2.jpg" alt="Postures in Gazebo"></button><figcaption>Predicted vs real posture, XYZ error distribution</figcaption></figure>
+<figure><button data-lb="img/mlp-bars.jpg" data-t="Mean spatial error of the direct models"><img class="wh" src="img/mlp-bars.jpg" alt="Model comparison"></button><figcaption>Mean spatial error of the direct models</figcaption></figure>
+</div></div>
+
+<div class="sec"><h4>Key lessons</h4><div class="les">
+<div><b>Data first</b><span>A clean acquisition protocol cut the error by more than half, without changing the model.</span></div>
+<div><b>Measure in space</b><span>The best joint-angle error does not always give the best hand position: both must be evaluated.</span></div>
+<div><b>Context matters</b><span>Segmenting the object made results worse: DINOv2 also relies on the scene around it.</span></div>
+</div></div>
+</template>
+
+<template id="i25">
+<div class="dl"><img src="img/logo-inserm.png" alt="Inserm U1093"></div>
+<div class="meta"><b>May – Jun 2025 · 1 month</b><span>INSERM U1093 CAPS, Dijon · 3rd-year internship</span></div>
+<p class="in">The lab uses the Pepper robot and wearable motion sensors in neuroscience experiments. My role was to make the robot's software maintainable and to give researchers a live view of the sensor data.</p>
+<div class="sec"><h4>What I did</h4><ul>
+<li>Refactored a Python code base of more than 2,000 lines for Pepper into object-oriented modules.</li>
+<li>Migrated internal data to a single SQL database: parameters, histories and interactions.</li>
+<li>Built a graphical interface showing live data from two Arduino Nicla Sense ME sensors (accelerations, 3D orientation), with recording for experiments.</li>
+<li>Programmed the Arduino side for sensor integration and communication.</li>
+</ul></div>
+<div class="sec"><h4>Technologies</h4><span class="chip">Python</span><span class="chip">Object-oriented programming</span><span class="chip">SQL</span><span class="chip">GUI</span><span class="chip">Arduino</span><span class="chip">Nicla Sense ME</span><span class="chip">Pepper</span>
+<p style="margin-top:16px"><a class="btn f" href="https://github.com/Ayoubihadi?tab=repositories">Code on GitHub ↗</a></p></div>
+<div class="sec"><h4>Photos and video</h4><p class="s">Click a photo to enlarge it.</p><div class="gal">
+<figure class="w2"><video src="img/nicla-demo.mp4" controls muted playsinline preload="metadata"></video><figcaption>Live demo: the wrist-mounted sensor follows the participant's arm in real time</figcaption></figure>
+<figure class="w2"><button data-lb="img/nicla-gui.jpg" data-t="Nicla Dual Viewer interface"><img class="wh" src="img/nicla-gui.jpg" alt="Nicla Dual Viewer interface"></button><figcaption>Nicla Dual Viewer: live acceleration curves and 3D orientation for both sensors</figcaption></figure>
+<figure><button data-lb="img/nicla-human.jpg" data-t="Human Nicla, wrist-mounted"><img class="wh" src="img/nicla-human.jpg" alt="Wrist-mounted Nicla sensor"></button><figcaption>Human Nicla (wrist-mounted)</figcaption></figure>
+<figure><button data-lb="img/nicla-robot.jpg" data-t="Robot Nicla"><img class="wh" src="img/nicla-robot.jpg" alt="Robot Nicla sensor"></button><figcaption>Robot Nicla</figcaption></figure>
+</div></div>
+</template>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s);
+
+/* Fallback illustrations for projects whose photos are not supplied yet */
+const A='#5b8cff',K='#0b0f14';
+const svg=(b,bg=K)=>`<svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice"><rect width="320" height="240" fill="${bg}"/><g stroke="#ffffff0d">${Array.from({length:14},(_,i)=>`<path d="M${i*24} 0v240M0 ${i*24}h320"/>`).join('')}</g>${b}</svg>`;
+const art={
+leaf:svg(`<path d="M160 30c70 10 90 80 50 130-30 30-90 25-110-15C80 100 100 40 160 30z" fill="#3c7d2c"/><path d="M110 160C140 110 170 80 205 50" stroke="#29581d" stroke-width="3" fill="none"/><circle cx="175" cy="95" r="30" fill="#ff5a3c" opacity=".45"/><circle cx="175" cy="95" r="15" fill="#ffd23c" opacity=".6"/><circle cx="140" cy="120" r="7" fill="#5a3a12"/><circle cx="180" cy="90" r="6" fill="#5a3a12"/><rect x="226" y="40" width="80" height="44" rx="6" fill="#fff"/><text x="234" y="58" font-family="Inter" font-size="10" fill="${K}">Grad-CAM</text><text x="234" y="75" font-family="Inter" font-weight="600" font-size="13" fill="${K}">conf. 0.94</text>`),
+stereo:svg(`<g fill="#e8ecf1"><rect x="40" y="30" width="44" height="28" rx="4"/><rect x="236" y="30" width="44" height="28" rx="4"/></g><circle cx="62" cy="44" r="9" fill="${K}"/><circle cx="258" cy="44" r="9" fill="${K}"/><path d="M62 58L130 150M62 58L200 150M258 58L120 150M258 58L190 150" stroke="#ffffff30"/>${Array.from({length:140},(_,i)=>{const a=i*2.39,r=6+Math.sqrt(i)*4.6;return`<circle cx="${160+Math.cos(a)*r*1.6}" cy="${140+Math.sin(a)*r*.6}" r="2" fill="hsl(${200+(i*3)%80} 80% ${50+(i%5)*6}%)"/>`}).join('')}`),
+tower:svg(`${Array.from({length:80},(_,i)=>`<rect x="${(i%10)*32+1}" y="${Math.floor(i/10)*30+1}" width="30" height="28" rx="2" fill="${[13,14,15,25,35,45,46,47,48,58,68,67,66,65].includes(i)?'#2a3441':'#151c25'}"/>`).join('')}${[[64,0],[160,30],[256,150]].map(([x,y])=>`<g transform="translate(${x+16} ${y+58})"><rect x="-10" y="-14" width="20" height="24" rx="2" fill="#e8ecf1"/><circle cy="-2" r="4" fill="${A}"/></g>`).join('')}${[[112,105],[175,165],[210,190]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="6" fill="#ff5a3c"/>`).join('')}<path d="M175 74L112 105" stroke="${A}" stroke-width="2"/>`),
+pi:svg(`<rect x="24" y="50" width="120" height="84" rx="8" fill="#1f6b3a"/><rect x="40" y="66" width="32" height="32" fill="#1a1a1a"/><g fill="#d9b44a">${Array.from({length:20},(_,i)=>`<rect x="${30+i*5.6}" y="54" width="3" height="6"/>`).join('')}</g><rect x="96" y="106" width="36" height="22" fill="#aab"/><rect x="170" y="40" width="130" height="140" rx="8" fill="#e8ecf1"/><text x="182" y="60" font-family="Inter" font-weight="600" font-size="11" fill="${K}">Supervision</text><polyline points="182,130 200,110 216,118 232,90 248,102 264,80 286,96" fill="none" stroke="#1f5eff" stroke-width="2.5"/><path d="M182 86h104" stroke="#ff5a3c" stroke-dasharray="4 3"/><path d="M144 92h26" stroke="#ffffff66" stroke-width="2" stroke-dasharray="4 3"/>`),
+nicla:svg(`<rect x="20" y="34" width="72" height="72" rx="8" fill="#0f6b6b"/><rect x="34" y="48" width="44" height="44" rx="4" fill="#0a4b4b"/><circle cx="80" cy="44" r="4" fill="#8fd41f"/><text x="20" y="124" fill="#ffffff99" font-family="Inter" font-size="10">Nicla Sense ME ×2</text>${[[A,0],['#e8ecf1',1],['#ff8a5c',2]].map(([c,k])=>`<polyline fill="none" stroke="${c}" stroke-width="1.8" points="${Array.from({length:40},(_,i)=>`${110+i*5},${70+k*50+Math.sin(i*.5+k*2)*14*Math.cos(i*.13)}`).join(' ')}"/>`).join('')}<text x="110" y="40" font-family="Inter" font-size="9" fill="#ffffff88">acceleration · 3D orientation · live</text>`)
+};
+
+/* Projects. Media: [type, file, caption, wide?] — missing files hide themselves */
+const P=[
+{id:'medibot',t:'MediBot: autonomous medical sample transport robot',c:'Robotics',d:'Since Jan 2025 · team project',cov:'img/medibot.jpg',
+s:'An autonomous mobile robot that carries medical samples between hospital laboratories. The full simulation on a Jackal UGV in Gazebo is complete; the real robot is now being built on a TurtleBot2 base with a Raspberry Pi 5 (16 GB) and a sample-handling arm we designed from scratch.',
+sec:[['Simulation (completed)',['Complete hospital world in Gazebo: corridors, laboratories and charging stations','Jackal UGV equipped with 2D/3D LiDAR and an Intel RealSense camera','Mapping of the hospital with SLAM Toolbox','Autonomous navigation with Nav2, including waypoint following between laboratories','Pick-and-place delivery scenario explored as a concept (arm not actuated in simulation)']],['Real robot (in progress)',['TurtleBot2 mobile base with a Raspberry Pi 5 (16 GB) running ROS 2','LiDAR mounted on top for mapping and localization','Sample-handling sliding arm designed and built from scratch by the team','Porting the simulated mapping and navigation stack to the real robot']]],
+res:['Simulation: hospital map built and autonomous navigation between laboratories validated','Real robot: base, electronics and custom arm assembled, integration under way'],
+tech:['ROS 2','Gazebo','Jackal UGV','SLAM Toolbox','Nav2','LiDAR','RealSense','TurtleBot2','Raspberry Pi 5'],
+media:[['v','img/medibot-sim.mp4','Gazebo / RViz: mapping, Nav2 navigation between laboratories and delivery scenario',1],['i','img/medibot.jpg','MediBot real robot: TurtleBot2 base, LiDAR and custom sample arm',1]]},
+{id:'traj',t:'Robust nonlinear trajectory tracking of a mobile robot',c:'Robotics',d:'Since Sep 2026 · team project',cov:'img/traj-gazebo.jpg',
+s:'Robust trajectory tracking for a differential-drive TurtleBot3 Burger, from ROS 2 + Gazebo simulation to the real robot. The project reproduces and extends a finite-time, flatness-based sliding mode controller (Rehman et al., 2025) and tests it under measured disturbances: wind, pushes, wheel slip, delay and sensor noise.',
+sec:[['Approach',['Flat model of the unicycle with dynamic extension: the (x, y) position is the flat output, turned into two disturbed double integrators','Integral terminal sliding surface and nonsingular manifold; the control law was re-derived from the paper’s proof after finding missing terms in the printed equation','Tuned version: boundary layer against chattering, bounded correction with anti-windup, integral zone and a damped inverse at zero speed','Reproducible disturbance protocol in a furnished Gazebo bedroom, with figure-eight tracking','LiDAR localization by scan matching, fused with wheel odometry through a complementary filter (an EKF was also evaluated)','Real robot: motor identification (about 250 ms loop delay), velocity watchdog and safety stops']]],
+res:['Constant 5 N wind on a slippery floor (sim, LiDAR): pushed 11 cm off, back below 2 cm in 17 s, then 6 mm on average','20 N gust (sim, LiDAR): thrown 36 cm off, back below 1 cm 4.9 s after the gust; with odometry only it stays 43 cm off','Real robot, figure-eight: 8 mm RMSE with the tuned controller vs 25 to 27 mm with the paper’s gains','Real robot under a leaf blower: a 20 cm, 53° slide corrected below 2 cm in 6.3 s with LiDAR feedback'],
+tech:['ROS 2 Jazzy','Gazebo Harmonic','TurtleBot3','Sliding mode control','LiDAR','EKF','Python'],
+media:[['v','img/traj-real.mp4','Real TurtleBot3 pushed by a leaf blower, LiDAR feedback',1],['v','img/traj-sim_lidar_wind_gust.mp4','Gazebo / RViz: 20 N wind gust, LiDAR feedback'],['v','img/traj-sim_odom_wind_gust.mp4','Same gust with wheel odometry only: the slide is never seen'],['i','img/traj-gazebo.jpg','Gazebo world: furnished bedroom with a 2 m × 2 m area'],['i','img/traj-sim-results.jpg','Simulation results under constant wind',1],['i','img/traj-real-results.jpg','Real robot results with LiDAR feedback',1],['i','img/traj-odom-vs-lidar.jpg','Real path and error: odometry vs LiDAR feedback',1]],
+link:['https://github.com/RassilM/Robust-Nonlinear-Control-of-a-Mobile-Robot','Repository on GitHub ↗']},
+{id:'ur10',t:'UR10 collaborative robot: pick and place into a vise',c:'Robotics',d:'Polytech Dijon · lab project',cov:'img/ur10.jpg',
+s:'Hands-on programming of a Universal Robots UR10 collaborative arm: an automated sequence that picks a part and places it precisely into a vise, in a workspace shared with people.',
+sec:[['Approach',['Programmed the full sequence on the teach pendant: approach, grasp, transfer, placement in the vise and retreat','Taught and adjusted waypoints and tool orientations for an accurate placement','Gripper actuation synchronised with the arm motion','Speeds and safety settings suited to a collaborative workspace']]],
+res:['Repeatable pick-and-place cycle into the vise, shown in the video'],
+tech:['Universal Robots UR10','Cobot','Teach pendant','Pick and place'],
+media:[['v','img/ur10.mp4','UR10 pick-and-place cycle into the vise',1]]},
+{id:'leaf',t:'Plant disease diagnosis with deep learning and explainable AI',c:'AI',d:'Sep – Dec 2026 · team project · completed',cov:'img/plant-cover.jpg',
+s:'From a single leaf photo, the system returns the crop, the disease (or healthy), its type (fungal, bacterial, viral, oomycete or pest), the pathogen and a confidence score, for 38 classes across 14 crops. The key finding is the gap between the lab and the field: a model that is 99.8% accurate on lab photos drops to 17–18% on real field photos. Fine-tuning on field photos raises it to 71.6%.',
+sec:[['Approach',['CNNs pre-trained on ImageNet (EfficientNet-B0, ConvNeXt-Tiny, timm), fine-tuned by transfer learning','Base training on PlantVillage: 54,305 lab images, 38 classes, 21 duplicates removed','Strong augmentation (crop, rotation, colour, blur), then fine-tuning on 1,812 PlantDoc field photos (454 for validation)','Gatekeeper model (EfficientNet-B0, 2 outputs) that rejects anything that is not a leaf of a supported crop','Confidence threshold of 0.84, chosen on validation so that given diagnoses are right at least 90% of the time','Grad-CAM maps showing the area of the photo that drove the decision','Rules written down before seeing results; the 236-photo field test set used once per adopted model; 76 leaked or contradictory copies removed']]],
+res:['Final model (ConvNeXt-Tiny fine-tuned on field photos): 71.6% on unseen field photos (95% CI 65.5–77.0%), 98.05% on lab photos','When the app decides, it is right 90.8% of the time (89 of 98 photos)','It decides for 41.5% of photos and answers “uncertain” for the rest','The gatekeeper rejects 100% of objects and flowers and keeps 98.7% of valid field photos'],
+tech:['Python','PyTorch','timm','ConvNeXt-Tiny','EfficientNet-B0','Grad-CAM','Transfer learning'],
+extra:`<div class="sec"><h4>The complete system on the 236 field test photos</h4><p class="s">Two models and a threshold: the gatekeeper filters the image, the diagnosis model names the disease, and below a confidence of 0.84 the app answers “uncertain”. The gatekeeper and threshold were set without these photos.</p>
+<div class="two"><table class="tbl"><thead><tr><th>What the app answers</th><th>Photos</th><th>Share</th></tr></thead><tbody>
+<tr><td>Correct diagnosis</td><td>89</td><td>37.7%</td></tr><tr><td>Wrong diagnosis above the threshold</td><td>9</td><td>3.8%</td></tr><tr><td>“Uncertain result”</td><td>135</td><td>57.2%</td></tr><tr><td>Wrongly rejected by the gatekeeper</td><td>3</td><td>1.3%</td></tr></tbody></table>
+<div class="kp"><div><strong>90.8%</strong>right when the app decides</div><div><strong>71.6%</strong>top-1 accuracy in the field</div><div><strong>×4</strong>field accuracy vs lab-only training</div><div><strong>38</strong>classes across 14 crops</div></div></div></div>
+<div class="sec"><h4>Gatekeeper: images that are not a supported leaf</h4><table class="tbl"><thead><tr><th>Images</th><th>Rejected</th></tr></thead><tbody>
+<tr><td>Field photos of the 14 crops</td><td>only 1.3% (98.7% kept)</td></tr><tr><td>Objects, scenes and flowers</td><td>100%</td></tr><tr><td>Artificial images (noise, flat colours, gradients)</td><td>100% of the kinds seen in training, 99% of the others</td></tr><tr><td>Bean and rice leaves, never seen</td><td>26.7% and 18.3%</td></tr></tbody></table></div>
+<div class="sec"><h4>Limitations</h4><ul><li>In the field, the diagnosis is right about 7 times out of 10; with the threshold the app says “uncertain” for about 6 photos out of 10.</li><li>A leaf from an unknown crop passes the gatekeeper about 3 times out of 4.</li><li>10 of the 38 classes have no field photo, so their field accuracy is not measured.</li><li>The field test set is small (236 photos): the margin of error is about ±6 points.</li><li>Three later attempts (320-pixel images, a two-model ensemble, reviewed labels) did not beat the final model under the pre-registered rule.</li></ul></div>`,
+media:[['i','img/plant-chart.jpg','Highly accurate in the lab, much less so in the field: lab vs field accuracy of the four models',1],['i','img/plant-correct.jpg','Correct diagnoses on field photos never seen in training',1],['i','img/plant-errors.jpg','Errors: wrong diagnoses despite a confidence above the threshold',1],['i','img/plant-gradcam.jpg','Grad-CAM: which part of the photo the model relies on',1],['i','img/plant-gatekeeper.jpg','Gatekeeper: objects, flowers and artificial images rejected; leaves of other crops sometimes pass',1]]},
+{id:'stereo',t:'3D reconstruction with stereo cameras',c:'Vision',d:'Mar 2026 · team project',cov:'img/stereo-3d.jpg',
+s:'A complete stereo vision pipeline, from camera calibration to a coloured 3D point cloud, validating and critically analysing each stage.',
+sec:[['Approach',['Chessboard calibration of both cameras on 25 image pairs, stereo reprojection error of 0.54 px','Rectification so that matching points lie on the same image row','CLAHE contrast enhancement and bilateral filter, disparity map with OpenCV StereoSGBM and optional WLS filtering','Disparity → depth → coloured point cloud, tested on the Teddy and Coin scenes']]],
+res:['Coloured 3D point cloud of a mobile robot (Robotnik platform) in the lab','Rectification proved essential for correct matches','Calibration quality and matching mode clearly drive the level of detail'],
+tech:['Python','OpenCV','StereoSGBM','Stereo calibration','Point clouds'],media:[['i','img/stereo-left.jpg','Original left image'],['i','img/stereo-right.jpg','Original right image'],['i','img/stereo-disparity.jpg','Disparity map: warm colours are close to the cameras, blue is far, black means no match was found'],['i','img/stereo-3d.jpg','Coloured 3D point cloud built from the disparity map']]},
+{id:'pi',t:'Industrial supervision system on Raspberry Pi 4',c:'Embedded',d:'Sep 2025 · team of 3',cov:'',
+s:'A lightweight alternative to SCADA: real-time data acquisition, storage, web interface and anomaly detection.',
+sec:[['Approach',['Raspberry Pi 4 as the central unit: database, web interface and network','Arduino UNO for real-time acquisition: temperature, humidity, light, sound, water level; drives LEDs, a buzzer and a servo','ROS 2 Humble architecture connected to the web interface through rosbridge and WebSocket','SQLite storage, live charts and threshold-based alerts','Secure remote access: SSH keys, SFTP, VNC and HTTPS through an Nginx reverse proxy']]],
+res:['Complete working chain: acquisition, storage, display and anomaly detection'],tech:['Raspberry Pi 4','Arduino','ROS 2','rosbridge','Python','JavaScript','SQLite','Nginx'],media:[]},
+{id:'tower',t:'Tower Defense game in C++',c:'Software',d:'Sep 2025 · team project',cov:'img/tower.jpg',
+s:'A 2D tower defense game built with object-oriented design: enemies follow paths on a tile map and towers placed along the way try to stop them.',
+sec:[['Approach',['Tile-based map with several enemy paths','Map, towers and enemies modelled as classes, using encapsulation and inheritance','Game loop handling enemy movement, tower attacks and rendering']]],
+res:['Playable game from start to finish'],tech:['C++','Object-oriented programming'],media:[['i','img/tower.jpg','Tile map with enemy paths and towers',1]]},
+{id:'boids',t:'ASFOUR Game: Boids simulation',c:'Software',d:'Team project',cov:'img/boids-asfour.jpg',
+s:'A flock of virtual birds in real time, emerging from three simple rules: separation, alignment and cohesion.',
+sec:[['Approach',['Implementation of Craig Reynolds’ Boids algorithm','Configurable alignment radius and live controls','Realistic avoidance of an aircraft detected by a rotating radar','Limited energy per boid, with a recharging mode']]],
+res:['Smooth, lifelike emergent group motion'],tech:['Python','Pygame'],
+media:[['i','img/boids-demo.gif','Live simulation',1],['i','img/boids-asfour.jpg','ASFOUR interface'],['i','img/boids-radar.jpg','Radar detecting nearby boids'],['i','img/boids-avion.jpg','Aircraft obstacle'],['i','img/boids-recharging.jpg','Energy and recharging']],
+link:['https://github.com/AdhamElkomi/BoidsSimul','Repository on GitHub ↗']}
+];
+const fb={pi:'pi'};
+const cats=['All','Robotics','AI','Vision','Embedded','Software'];
+let cur='All';
+const draw=()=>{
+ $('#filters').innerHTML=cats.map(c=>`<button aria-pressed="${c===cur}" data-f="${c}">${c}</button>`).join('');
+ $('#grid').innerHTML=P.filter(p=>cur==='All'||p.c===cur).map(p=>`<button class="pj" data-p="${p.id}">${p.cov?`<img src="${p.cov}" alt="" loading="lazy">`:art[fb[p.id]]}<div class="b"><small>${p.c} · ${p.d}</small><h3>${p.t}</h3><span class="go">View project →</span></div></button>`).join('');
+};
+draw();
+
+const dlg=$('#dlg'),lb=$('#lb');
+const fig=([k,s,c,w])=>k==='v'
+ ?`<figure class="${w?'w2':''}"><video src="${s}" controls muted playsinline preload="metadata"></video>${c?`<figcaption>${c}</figcaption>`:''}</figure>`
+ :`<figure class="${w?'w2':''}"><button data-lb="${s}" data-t="${c}"><img class="${/plant-|traj-.*results|odom-vs/.test(s)?'wh':''}" src="${s}" alt="${c}" loading="lazy"></button>${c?`<figcaption>${c}</figcaption>`:''}</figure>`;
+const openP=p=>{
+ $('#dt').textContent=p.t;
+ $('#db').innerHTML=`<div class="meta"><b>${p.c}</b><span>${p.d}</span></div><p class="in">${p.s}</p>
+ <div style="margin-top:12px">${p.tech.map(x=>`<span class="chip">${x}</span>`).join('')}</div>
+ <div class="sec"><div class="cols"><div>${p.sec.map(([h,l])=>`<h4>${h}</h4><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>`).join('')}</div>
+ <div><h4>Results</h4><ul>${p.res.map(x=>`<li>${x}</li>`).join('')}</ul>${p.link?`<p style="margin-top:18px"><a class="btn f" href="${p.link[0]}">${p.link[1]}</a></p>`:''}</div></div></div>${p.extra||''}
+ <div class="sec" id="msec"><h4>Photos and videos</h4><p class="s">Click a photo to enlarge it.</p><div class="gal">${p.media.length?p.media.map(fig).join(''):`<figure class="w2">${art[fb[p.id]]}<figcaption>Illustration of the project</figcaption></figure>`}</div></div>`;
+ dlg.showModal();dlg.scrollTop=0;
+};
+const ph=[['Stage 1','Real Pepper, first trials','17 + 9 images. Nearest neighbours in DINOv2 space give the best results.','0.090 rad','Nearest neighbour · ≈ 5°'],
+['Stage 2','Real Franka FR3','50 images, fixed camera. With more data, Ridge regression takes the lead.','0.082 rad','Ridge regression'],
+['Stage 3','Pepper, clean dataset','76 images in a controlled setup. Spatial analysis in Gazebo and a hybrid cosine method.','0.037 rad','KNN-2 · hybrid 15.99 mm'],
+['Stage 4','Franka FR3 simulation','ROS 2, MoveIt, Gazebo: 1000 generated positions, inverse-kinematics labels, nonlinear models.','12.75 mm','MLP · leave-one-out']];
+const bars=[['Ridge',25.8],['RBF-SVR',16.81],['RBF-SVR per joint',16.81],['MLP',12.75,'a']];
+const openX=id=>{
+ $('#dt').textContent=id==='i26'?'Predicting a robot’s posture from a single image':'Pepper software and Nicla Sense ME sensors';
+ const db=$('#db');db.replaceChildren($('#'+id).content.cloneNode(true));
+ if(id==='i26'){$('#phases').innerHTML=ph.map(([s,b,t,v,e])=>`<div><small>${s}</small><b>${b}</b><span>${t}</span><strong>${v}</strong><em>${e}</em></div>`).join('');
+  $('#bars').innerHTML=bars.map(([n,v,c=''])=>`<div class="bar ${c}"><span>${n}</span><i><b style="width:${v/25.8*100}%"></b></i><span>${v} mm</span></div>`).join('')}
+
+ dlg.showModal();dlg.scrollTop=0;
+};
+document.addEventListener('click',e=>{
+ const f=e.target.closest('[data-f]');if(f){cur=f.dataset.f;draw();return}
+ const p=e.target.closest('[data-p]');if(p){openP(P.find(x=>x.id===p.dataset.p));return}
+ const x=e.target.closest('[data-x]');if(x){openX(x.dataset.x);return}
+ const l=e.target.closest('[data-lb]');if(l){$('#li').removeAttribute('src');$('#li').src=l.dataset.lb;$('#li').alt=l.dataset.t;$('#lt').textContent=l.dataset.t;lb.showModal();return}
+ if(e.target.closest('[data-close]'))e.target.closest('dialog').close();
+ if(e.target.tagName==='DIALOG')e.target.close();
+});
+dlg.addEventListener('close',()=>dlg.querySelectorAll('video').forEach(v=>v.pause()));
+
+const S=[['Robotics',['ROS 2 (Jazzy, Humble)','MoveIt','Gazebo','RViz','Nav2','SLAM Toolbox','Webots','Pepper','Franka FR3','UR10','TurtleBot']],
+['Perception & AI',['DINOv2','scikit-learn','MLP · SVR · KNN · Ridge','Cross-validation','OpenCV','Stereo vision']],
+['Programming',['Python','C++','Object-oriented programming','SQL','Linux','MATLAB','Simulink']],
+['Embedded & design',['Arduino','Nicla Sense ME','Raspberry Pi','LiDAR and RealSense sensors','Fusion 360']]];
+$('#sk').innerHTML=S.map(([h,l])=>`<div><h3>${h}</h3>${l.map(x=>`<span>${x}</span>`).join('')}</div>`).join('');
+}
+</script>
+</body>
+</html>
